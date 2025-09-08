@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Modern Landing Page</title>
+    <title>Frontend Developer Portfolio</title>
     <link rel="stylesheet" href="css/styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -12,14 +12,14 @@
         <nav class="navbar">
             <div class="nav-container">
                 <div class="nav-logo">
-                    <h2>Brand</h2>
+                    <h2>Your Name</h2>
                 </div>
                 <ul class="nav-menu">
                     <li class="nav-item">
                         <a href="#home" class="nav-link">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#features" class="nav-link">Features</a>
+                        <a href="#projects" class="nav-link">Projects</a>
                     </li>
                     <li class="nav-item">
                         <a href="#about" class="nav-link">About</a>
@@ -41,13 +41,13 @@
         <section id="home" class="hero">
             <div class="hero-container">
                 <div class="hero-content">
-                    <h1 class="hero-title">Welcome to the Future</h1>
+                    <h1 class="hero-title">Hi, I'm Your Name</h1>
                     <p class="hero-subtitle">
-                        Experience the next generation of digital innovation with our cutting-edge solutions.
+                        Passionate Frontend Developer creating beautiful and functional web experiences.
                     </p>
                     <div class="hero-buttons">
-                        <button class="btn btn-primary">Get Started</button>
-                        <button class="btn btn-secondary">Learn More</button>
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
                     </div>
                 </div>
                 <div class="hero-image">
@@ -61,40 +61,34 @@
             </div>
         </section>
 
-        <section id="features" class="features">
+        <section id="projects" class="features">
             <div class="container">
-                <h2 class="section-title">Our Features</h2>
-                <p class="section-subtitle">Discover what makes us unique</p>
+                <h2 class="section-title">My Projects</h2>
+                <p class="section-subtitle">A showcase of my recent work</p>
                 <div class="features-grid">
                     <div class="feature-card">
                         <div class="feature-icon">
-                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="12" cy="12" r="3"/>
-                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
-                            </svg>
+                            <img src="assets/images/project1.jpg" alt="Project 1" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
                         </div>
-                        <h3>Fast Performance</h3>
-                        <p>Lightning-fast load times and optimized performance for the best user experience.</p>
+                        <h3>E-commerce Website</h3>
+                        <p>A responsive e-commerce site built with React and Node.js, featuring payment integration and admin dashboard.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem;">View Project</a>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">
-                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
-                            </svg>
+                            <img src="assets/images/project2.jpg" alt="Project 2" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
                         </div>
-                        <h3>Secure & Safe</h3>
-                        <p>Enterprise-grade security with end-to-end encryption and advanced protection.</p>
+                        <h3>Weather App</h3>
+                        <p>A sleek weather application using JavaScript and API integration, with location-based forecasts and beautiful animations.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem;">View Project</a>
                     </div>
                     <div class="feature-card">
                         <div class="feature-icon">
-                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                                <polyline points="3.27,6.96 12,12.01 20.73,6.96"/>
-                                <line x1="12" y1="22.08" x2="12" y2="12"/>
-                            </svg>
+                            <img src="assets/images/project3.jpg" alt="Project 3" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
                         </div>
-                        <h3>Scalable</h3>
-                        <p>Grow your business with our scalable infrastructure that adapts to your needs.</p>
+                        <h3>Portfolio Website</h3>
+                        <p>This very portfolio website built with vanilla HTML, CSS, and JavaScript, showcasing modern design and responsive layout.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top: 1rem;">View Project</a>
                     </div>
                 </div>
             </div>
@@ -104,18 +98,18 @@
             <div class="container">
                 <div class="about-content">
                     <div class="about-text">
-                        <h2>About Us</h2>
+                        <h2>About Me</h2>
                         <p>
-                            We are a team of passionate developers and designers dedicated to creating 
-                            exceptional digital experiences. Our mission is to empower businesses 
-                            with innovative technology solutions that drive growth and success.
+                            I'm a passionate frontend developer with expertise in HTML, CSS, and JavaScript.
+                            I love creating beautiful, responsive, and user-friendly web applications that
+                            provide excellent user experiences.
                         </p>
                         <p>
-                            With years of experience in the industry, we understand the challenges 
-                            businesses face in the digital landscape and provide tailored solutions 
-                            that deliver real results.
+                            With a keen eye for design and a strong foundation in modern web technologies,
+                            I strive to build websites that are not only functional but also visually
+                            appealing and accessible to all users.
                         </p>
-                        <button class="btn btn-primary">Learn More About Us</button>
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
                     </div>
                     <div class="about-image">
                         <div class="about-placeholder">
@@ -151,7 +145,7 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Modern Landing Page. All rights reserved.</p>
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
         </div>
     </footer>
 

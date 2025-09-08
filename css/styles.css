@@ -240,10 +240,14 @@ body {
 }
 
 .feature-icon {
-    width: 64px;
-    height: 64px;
     margin: 0 auto 1rem;
     color: var(--primary-color);
+}
+
+.feature-icon img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
 }
 
 .feature-card h3 {
